@@ -1,13 +1,13 @@
-"""
-OpenAI LLM initialization and configuration.
-"""
+# """
+# OpenAI LLM initialization and configuration.
+# """
 
-import os
+# import os
 
-from dotenv import load_dotenv
-from langchain_openai import ChatOpenAI
+# from dotenv import load_dotenv
+# from langchain_openai import ChatOpenAI
 
-load_dotenv()
-os.environ["OPENAI_API_KEY"] = os.getenv("OPENAI_API_KEY", "")
+# load_dotenv()
+# os.environ["OPENAI_API_KEY"] = os.getenv("OPENAI_API_KEY", "")
 
-llm = ChatOpenAI(model="gpt-4o")
+# llm = ChatOpenAI(model="gpt-4o")
